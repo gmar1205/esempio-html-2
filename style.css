@@ -1,0 +1,293 @@
+
+/* ==============================
+   1. IMPOSTAZIONI GENERALI
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #263238;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==============================
+   2. HEADER E NAVIGAZIONE
+============================== */
+
+.site-header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-list a {
+    color: #dbeafe;
+    transition: color 0.3s;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+    color: #60a5fa;
+}
+
+/* ==============================
+   3. HERO SECTION
+============================== */
+
+.hero {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    color: #dbeafe;
+    font-size: 18px;
+}
+
+.hero-button {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    background-color: rgb(22, 7, 75);
+    color: #cfd1d8;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background-color: #103d74;
+}
+
+.btn-secondary {
+    background-color: rgb(228, 226, 235);
+    color: rgb(22, 7, 75);
+    border: 2px solid white;
+}
+.btn-secondary:hover {
+    transform: translateY(-3px);
+    background-color: #97b5da;
+}
+
+/* ==============================
+   4. LAYOUT PRINCIPALE
+============================== */
+
+.layout {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+main section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+main section h2 {
+    margin-bottom: 10px;
+    color: #172554;
+}
+
+main section header {
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   5. CARDS
+============================== */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #eff6ff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.card h3 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+/* ==============================
+   6. LISTE E TESTIMONIANZE
+============================== */
+
+main ol {
+    padding-left: 25px;
+}
+
+main ol li {
+    margin-bottom: 12px;
+}
+
+blockquote {
+    padding: 20px;
+    background-color: #eff6ff;
+    border-left: 4px solid #2563eb;
+    border-radius: 5px;
+}
+
+blockquote footer {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #1e40af;
+}
+
+/* ==============================
+   7. SIDEBAR
+============================== */
+
+aside {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    height: fit-content;
+}
+
+aside h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+aside ul {
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+aside li {
+    margin-bottom: 10px;
+}
+
+aside a {
+    color: #2563eb;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+aside dt {
+    font-weight: bold;
+    color: #1e40af;
+    margin-top: 15px;
+}
+
+aside dd {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* ==============================
+   8. FOOTER
+============================== */
+
+.site-footer {
+    background-color: #172554;
+    color: white;
+    padding: 40px 8%;
+}
+
+.site-footer h2 {
+    margin-bottom: 15px;
+}
+
+.site-footer address {
+    font-style: normal;
+    margin-bottom: 30px;
+    color: #dbeafe;
+}
+
+.site-footer a {
+    color: #93c5fd;
+}
+
+.site-footer > p {
+    text-align: center;
+    border-top: 1px solid #334779;
+    padding-top: 20px;
+}
+
+/* ==============================
+   9. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .nav-list {
+        gap: 15px;
+    }
+}
